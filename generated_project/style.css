@@ -1,0 +1,188 @@
+/* Basic styles for the body */
+body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f7f6; /* Light gray background */
+    color: #333;
+}
+
+/* Styles for the main app container */
+#app-container {
+    max-width: 800px;
+    margin: 50px auto; /* Center the container with top/bottom margin */
+    padding: 30px;
+    background-color: #ffffff; /* White background for the app */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Subtle shadow */
+    border-radius: 10px;
+}
+
+/* Styles for the h1 title */
+h1 {
+    text-align: center;
+    color: #2c3e50; /* Darker blue for the title */
+    margin-bottom: 30px;
+}
+
+/* Styles for the task input section */
+.task-input-section {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+/* Styles for the new task input field */
+#new-task-input {
+    flex-grow: 1;
+    padding: 12px 15px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+/* Styles for the add task button */
+#add-task-button {
+    padding: 12px 20px;
+    background-color: #28a745; /* Green for add action */
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s ease;
+}
+
+#add-task-button:hover {
+    background-color: #218838; /* Darker green on hover */
+}
+
+/* Styles for the task list */
+#task-list {
+    list-style: none;
+    padding: 0;
+}
+
+/* Styles for individual task items */
+#task-list li {
+    background-color: #f9f9f9;
+    margin-bottom: 10px;
+    padding: 15px;
+    border-radius: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+    transition: background-color 0.3s ease;
+}
+
+#task-list li:hover {
+    background-color: #f0f0f0;
+}
+
+/* Styles for completed tasks */
+#task-list li.completed {
+    text-decoration: line-through;
+    color: #888;
+    background-color: #e9ecef;
+}
+
+/* Styles for task buttons (edit and delete) */
+#task-list li button {
+    padding: 8px 12px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 14px;
+    margin-left: 8px;
+    transition: background-color 0.3s ease;
+}
+
+#task-list li .edit-button {
+    background-color: #007bff; /* Blue for edit action */
+    color: white;
+}
+
+#task-list li .edit-button:hover {
+    background-color: #0056b3; /* Darker blue on hover */
+}
+
+#task-list li .delete-button {
+    background-color: #dc3545; /* Red for delete action */
+    color: white;
+}
+
+#task-list li .delete-button:hover {
+    background-color: #c82333; /* Darker red on hover */
+}
+
+/* Media Queries for Responsiveness */
+@media (max-width: 768px) {
+    #app-container {
+        max-width: 90%;
+        margin: 20px auto;
+        padding: 20px;
+    }
+
+    h1 {
+        font-size: 24px;
+        margin-bottom: 20px;
+    }
+
+    .task-input-section {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    #new-task-input {
+        padding: 10px 12px;
+        font-size: 14px;
+    }
+
+    #add-task-button {
+        padding: 10px 15px;
+        font-size: 14px;
+        width: 100%; /* Make button full width */
+    }
+
+    #task-list li {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 12px;
+    }
+
+    #task-list li button {
+        margin-top: 10px;
+        margin-left: 0;
+        width: 100%; /* Make buttons full width */
+    }
+
+    #task-list li .edit-button {
+        margin-bottom: 5px; /* Add some space between edit and delete buttons */
+    }
+}
+
+@media (max-width: 480px) {
+    #app-container {
+        margin: 10px auto;
+        padding: 15px;
+    }
+
+    h1 {
+        font-size: 20px;
+    }
+
+    #new-task-input,
+    #add-task-button {
+        padding: 8px 10px;
+        font-size: 13px;
+    }
+
+    #task-list li {
+        padding: 10px;
+    }
+
+    #task-list li button {
+        padding: 6px 8px;
+        font-size: 12px;
+    }
+}
